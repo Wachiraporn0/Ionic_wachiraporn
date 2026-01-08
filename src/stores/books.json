@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "title": "เทคโนโลยีเครื่องมือ AI",
+    "author": "JACK PK",
+    "price": "299",
+    "available_copies": 3,
+    "cover_url": "https://mp-static.se-ed.com/e-book-audio/3jak21vw7n63g6a1d3gz/image/3viz7sf7" 
+  },
+  {
+    "id": 2,
+    "title": "การเขียนโปรแกรมด้วย Golang",
+    "author": "สุพจน์ ลำพอง",
+    "price": "217",
+    "available_copies": 0,
+    "cover_url": "https://mp-static.se-ed.com/physical/cover/tn4y94tgl52bog0966gr/image/gmiauydi"
+  },
+  {
+    "id": 3,
+    "title": "คู่มือเขียนโปรแกรม Python",
+    "author": "คณิต สงพาศน์",
+    "price": "265",
+    "available_copies": 5,
+    "cover_url": "https://cdn-icons-png.flaticon.com/512/2232/2232688.png"
+  },
+  {
+    "id": 4,
+    "title": "คอมพิวเตอร์ขั้นพื้นฐาน",
+    "author": "JACK PK",
+    "price": "299",
+    "available_copies": 3,
+    "cover_url": "https://api.chulabook.com/images/pid-200979.JPG"
+  },
+  {
+    "id": 5,
+    "title": "กฎหมายคอมพิวเตอร์",
+    "author": "ศุภกร มีงาม",
+    "price": "454",
+    "available_copies": 0,
+    "cover_url": "https://mp-static.se-ed.com/physical/cover/3iyd3kkhkjaxb6og4l1w/image/g2igha54"
+  },
+  {
+    "id": 6,
+    "title": "คู่มือเขียนโปรแกรม Arduino",
+    "author": "ปรีดา สงวนชาติ",
+    "price": "359",
+    "available_copies": 5,
+    "cover_url": "https://mp-static.se-ed.com/physical/cover/eepglklgd0bg3197sluu/image/ep5f71k0"
+  },
+  {
+    "id": 7,
+    "title": "ไดอารี่ของหุ่นยนต์ Arduino",
+    "author": "ปรีดา สงวนชาติ",
+    "price": "359",
+    "available_copies": 5,
+    "cover_url": "https://mp-static.se-ed.com/physical/cover/eepglklgd0bg3197sluu/image/ep5f71k0"
+  },
+  {
+    "id": 8,
+    "title": "เทคนิคเขียนโปรแกรมทุกแบบที่ควรมี",
+    "author": "JACK PK",
+    "price": "299",
+    "available_copies": 3,
+    "cover_url": "https://mp-static.se-ed.com/e-book-audio/cd67ew4tk226ftgeh5cj/image/17i3qvkh"
+  },
+  {
+    "id": 9,
+    "title": "การเขียนโค้ดเบื้องต้นด้วย AI Data Science",
+    "author": "ชาตรี เก่งคำ",
+    "price": "563",
+    "available_copies": 5,
+    "cover_url": "https://mp-static.se-ed.com/e-book-audio/4jcu39jr18f5bayegtqk/image/obdi2k89"
+  }
+]
+   
